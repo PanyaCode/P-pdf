@@ -1,0 +1,9 @@
+customtkinter
+PyMuPDF
+Pillow
+pdf2docx
+docx2pdf
+rembg
+onnxruntime
+pyinstaller
+tkinterdnd2-universal
